@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forgotten Forest, AccessQuest</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip">Skip to Main Content</a>
+
+    <header>
+        <div class="header">
+            <a href="index.html" class="logo">
+                AccessQuest
+                <span>The Explorer's Journal</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#adventures">Adventures</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="forest-intro container">
+            <a href="index.html#adventures">
+               Back to Adventures
+            </a>
+
+            <p class="subtitle">Chapter 01 · Color Contrast</p>
+            <h1>The Forgotten Forest</h1>
+
+            <p>
+                The signs of the forgotten forest have faded. Help travelers find their way by restoring the colors of the forest signs.
+            </p>
+
+            <p class="handwriting">
+                Every traveler deserves a clear path.
+            </p>
+        </section>
+
+        <section class="container forest-challenge" id="task-one">
+            <div class="progress-title">
+                <h2>Restore the Forest</h2>
+                <span id="sign-progress">0 / 2</span>
+            </div>
+
+            <label for="forest-progress">
+                Challenges completed
+            </label>
+
+            <progress id="forest-progress" value="0" max="2">
+                0 out of 2
+            </progress>
+
+            <div class="forest-view">
+                <img src="images/Sunlit_Fantasy_Forest_Path.png"
+                     alt="A winding trail through an enchanted forest">
+
+                <div class="wooden-sign">
+                    <p id="forest-sign">
+                        Forest Trail
+                    </p>
+                </div>
+            </div>
+
+            <div class="forest-instructions">
+                <p class="subtitle" id="task-number">
+                    Task 01 of 02
+                </p>
+
+                <h2 id="challenge-title">
+                    Restore the Trail Sign
+                </h2>
+
+                <p id="challenge-description">
+                    Choose a color combination that makes the forest sign easier to read.
+                </p>
+            </div>
+
+            <div class="color-choices">
+                <button type="button"
+                        class="color-button"
+                        id="option-one">
+
+                    <span class="color-preview faded">Aa</span>
+                    Faded Moss
+                    <span class="color-info">
+                        Light gray-green on pale green
+                    </span>
+
+                </button>
+
+                <button type="button"
+                        class="color-button"
+                        id="option-two">
+
+                    <span class="color-preview deep">Aa</span>
+                    Deep Forest
+                    <span class="color-info">
+                        White on dark green
+                    </span>
+
+                </button>
+
+                <button type="button"
+                        class="color-button"
+                        id="option-three">
+
+                    <span class="color-preview golden">Aa</span>
+                    Golden Mist
+                    <span class="color-info">
+                        Muted gold on pale yellow
+                    </span>
+                </button>
+            </div>
+
+            <p id="forest-feedback" role="status">
+                Select a color combination to restore the sign.
+            </p>
+
+            <button type="button"
+                    class="card-button next-sign"
+                    id="next-sign"
+                    disabled>
+                Continue to Next Challenge
+            </button>
+        </section>
+
+        <section class="container">
+            <div class="forest-note">
+                <p class="subtitle">Explorer's Note</p>
+                <h2>Why does contrast matter?</h2>
+
+                <p>
+                    Good color contrast makes text easier to read, especially for people with low vision.
+                </p>
+
+                <p>
+                    WCAG Level AA requires a contrast ratio  of at least 4.5:1 for normal text and 3:1 for large text.
+                </p>
+
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">
+                    Learn more about color contrast
+                </a>
+            </div>
+        </section>
+
+<!-- 02 -->
+        <section class="container forest-challenge"
+                 id="task-two" hidden>
+
+            <div class="progress-title">
+                <h2>Restore the Forest</h2>
+                <span id="shadow-progress">1 / 2</span>
+            </div>
+
+            <label for="task-two-progress">
+                Challenges completed
+            </label>
+
+            <progress id="task-two-progress" value="1" max="2">
+                1 out of 2
+            </progress>
+
+            <div class="forest-view">
+                <img src="images/Enchanted_Forest_Ruins_and_Waterfall.png"
+                     alt="Ancient stone ruins surrounded by forest">
+                <div class="dark-overlay" id="shadow"></div>
+                <div class="hidden-message">
+                    <h3>Follow the Light</h3>
+                    <p>Your forest treasure awaits.</p>
+                </div>
+            </div>
+
+
+            <div class="forest-instructions">
+                <p class="subtitle">Task 02 of 02</p>
+                <h2>Reveal the Hidden Message</h2>
+                <p>
+                    A secret message lies hidden among the ancient ruins. Adjust the shadows to reveal the message and complete your forest adventure.
+                </p>
+            </div>
+
+            <div class="forest-note">
+                <p class="subtitle">Explorer's Note</p>
+                <p>
+                    Bright or busy backgrounds can make text difficult to read. Adding a dark overlay behind light-colored text can improve contrast and readability.
+                </p>
+            </div>
+
+
+            <div class="shadow-settings">
+                <label for="shadow-slider">
+                    Adjust the shadows
+                </label>
+
+                <input type="range"
+                       id="shadow-slider"
+                       min="0"
+                       max="100"
+                       value="0"
+                       step="5">
+                <div class="slider-labels">
+                    <span>Light</span>
+                    <span>Dark</span>
+                </div>
+            </div>
+
+
+            <p class="challenge-feedback"
+               id="shadow-feedback"
+               role="status">
+                Adjust the shadows to help the message stand out.
+            </p>
+
+            <button type="button"
+                    class="card-button next-sign"
+                    id="next-location"
+                    disabled>
+                Complete Forest Challenge
+            </button>
+        </section>
+
+        <section class="container forest-reward meadow-reward">
+            <p class="subtitle">Your Reward</p>
+            <img src="images/Golden_Edged_Sparkling_Green_Leaf.png"
+                 alt="The Forest Leaf collectible">
+            <h2>The Forest Leaf</h2>
+            <p class="handwriting">
+                Every great journey begins with a clear path.
+            </p>
+
+            <p>
+                Complete both forest challenges to earn your first collectible.
+            </p>
+
+            <p class="reward-status" id="leaf-status" role="status">
+                Reward locked
+            </p>
+
+            <button type="button"
+                    class="card-button"
+                    id="collect-leaf"
+                    disabled>
+                Collect Forest Leaf
+            </button>
+
+            <div class="meadow-links">
+                <a href="journal.html" class="journal-button">
+                    View My Journal
+                </a>
+                <button type="button"
+                        class="card-button"
+                        id="next-chapter"
+                        disabled>
+                    Next Chapter
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div>
+                <p class="footer-logo">AccessQuest</p>
+                <p>Explore. Discover. Create.</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#adventures">Expedition</a></li>
+                <li><a href="journal.html">My Journal</a></li>
+            </ul>
+
+            <p class="copyright">&copy; 2026 AccessQuest</p>
+        </div>
+    </footer>
+    <script src="js/forest.js"></script>
+</body>
+</html>

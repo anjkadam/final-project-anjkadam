@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hidden Village, AccessQuest</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip">Skip to Main Content</a>
+    <header>
+        <div class="header">
+            <a href="index.html" class="logo">
+                AccessQuest
+                <span>The Explorer's Journal</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#adventures">Adventures</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="container forest-intro">
+            <a href="index.html#adventures">
+                Back to Adventures
+            </a>
+
+        <p class="subtitle">Chapter 03 · Accessible Forms</p>
+        <h1>The Hidden Village</h1>
+        <p>
+            Beyond the forgotten forest and the buzzing meadow lies a hidden village. But its gates remain closed because the village entry permit has lost its accessibility features.
+        </p>
+
+        <p class="handwriting">
+            Every explorer deserves a welcoming entrance.
+        </p>
+        </section>
+
+    <section class="container forest-challenge"
+        id="village-challenge">
+        <div class="progress-title">
+            <h2>Restore the Village</h2>
+            <span id="village-progress-text">0 / 3</span>
+        </div>
+
+        <label for="village-progress">
+            Accessibility barriers repaired
+        </label>
+
+        <progress id="village-progress" value="0" max="3">
+            0 out of 3
+        </progress>
+
+        <div class="village-view">
+                <img
+                    id="village-image"
+                    src="images/Enchanted_Woodland_Village_Gate.png"
+                    alt="An enchanted woodland village behind closed wooden gates">
+        </div>
+
+        <div class="forest-instructions">
+            <p class="subtitle">Your Final Mission</p>
+            <h2>Repair the Broken Entry Permit</h2>
+            <p>
+                The village entry permit contains three accessibility barriers. Inspect each problem, choose the correct solution and restore the permit to unlock the village gates.
+            </p>
+        </div>
+        
+        
+        <div class="gatekeeper-message">
+            <p class="subtitle">
+                A Message from the Gatekeeper
+            </p>
+
+            <p class="handwriting">
+                "Our village welcomes every explorer. Help us restore the entry permit so that everyone can enter without barriers!"
+            </p>
+        </div>
+        
+        
+        <section class="entry-permit">
+            <p class="subtitle">
+                Official Explorer Document
+            </p>
+            <h2>Village Entry Permit</h2>
+
+            <p class="permit-intro">
+                Inspect the sample permit and repair its three accessibility problems.
+            </p>
+
+            <p class="form-note">
+                This is a simulated form for learning purposes.
+            </p>
+
+        <div class="permit-field" id="label-field">
+            <div class="field-heading">
+                <h3 id="name-label">Field 1</h3>
+
+                <button
+                    type="button"
+                    class="repair-button"
+                    id="repair-label">
+                    Repair Label
+                </button>
+            </div>
+
+                <p class="sample-input">
+                    Enter your name
+                </p>
+            </div>
+            
+            
+        <div class="permit-field" id="required-field">
+            <div class="field-heading">
+                <h3 id="purpose-label">
+                    Purpose of visit
+                </h3>
+                
+                <button
+                type="button"
+                class="repair-button"
+                id="repair-required">
+                    Repair Instructions
+                </button>
+            </div>
+
+                <p class="sample-input sample-select">
+                    Choose a purpose
+                    <span>&#9662;</span>
+                    <!-- downward-pointing triangle in unicode-->
+                </p>
+
+                <p id="required-instruction" hidden>
+                    Please select a purpose for your visit.
+                </p>
+            </div>
+
+
+        <div class="permit-field" id="error-field">
+            <h3>Email address</h3>
+            <p class="sample-input invalid-input">
+                    explorer123
+            </p>
+
+            <div class="field-heading error-heading">
+                <p id="sample-error">
+                    Error!
+                </p>
+
+                <button
+                    type="button"
+                    class="repair-button"
+                    id="repair-error">
+                    Repair Error Message
+                </button>
+            </div>
+        </div>
+
+        <div class="repair-progress">
+            <p>Repairs completed</p>
+            <p id="repair-count">0 / 3</p>
+        </div>
+    </section>
+    
+    
+    <section class="repair-panel"
+        id="repair-panel"
+        hidden>
+        
+        <p class="subtitle">
+            Restore the Permit
+        </p>
+
+        <h2 id="repair-title" tabindex="-1">
+            <!-- allows JS to move focus to the heading -->
+            Repair the Missing Label
+        </h2>
+
+        <p id="repair-question">
+            Which solution would make this field more accessible?
+        </p>
+
+        <div class="answer-options">
+            <button
+                type="button"
+                class="repair-choice"
+                id="repair-option-one">
+                Use placeholder text only
+            </button>
+
+            <button
+                type="button"
+                class="repair-choice"
+                id="repair-option-two">
+                Add a clear, permanent field label
+            </button>
+            
+            <button
+                type="button"
+                class="repair-choice"
+                id="repair-option-three">
+                Use a decorative icon
+            </button>
+        </div>
+    </section>
+    
+    
+        <p class="challenge-feedback"
+        id="village-feedback"
+        role="status">
+        Select a repair button on the permit to begin restoring its accessibility.
+        </p>
+        
+        <div class="forest-note">
+            <p class="subtitle">Explorer's Note</p>
+            
+            <p>
+                Accessible forms help everyone understand what information is needed and how to provide it correctly.
+            </p>
+
+            <p>
+                Clear labels, required field instructions and helpful error messages reduce confusion and make forms easier to complete.
+            </p>
+        </div>
+        
+        <button
+            type="button"
+            class="card-button next-sign unlock-village"
+            id="unlock-village"
+            disabled>
+            Unlock the Village Gates
+        </button>
+    </section>
+
+
+    <section class="container forest-reward village-reward">
+        <p class="subtitle">
+                Your Final Reward
+            </p>
+
+        <img
+        src="images/Watercolor_Golden_Key_with_Green_Gem.png"
+        alt="The golden Village Key collectible">
+        
+        <h2>The Village Key</h2>
+        <p class="handwriting">
+            Accessibility opens doors for everyone.
+        </p>
+
+        <p>
+            Restore the village entry permit and unlock the gates to earn your final collectible and complete your expedition.
+        </p>
+
+        <p class="reward-status"
+            id="village-key-status"
+            role="status">
+            Reward locked
+        </p>
+
+            <button
+                type="button"
+                class="card-button"
+                id="collect-village-key"
+                disabled>
+                Collect Village Key
+            </button>
+
+    <div class="meadow-links">
+        <a href="index.html#adventures"
+        class="journal-button">
+        Back to Expedition
+        </a>
+
+        <a href="journal.html"
+        class="card-button"
+        id="view-journal">
+        View My Journal
+        </a>
+    </div>
+</section>
+
+</main>
+
+
+    <footer>
+        <div class="footer">
+            <div>
+                <p class="footer-logo">AccessQuest</p>
+                <p>Explore. Discover. Create.</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#adventures">Expedition</a></li>
+                <li><a href="journal.html">My Journal</a></li>
+            </ul>
+            
+            <p class="copyright">
+                &copy; 2026 AccessQuest
+            </p>
+        </div>
+    </footer>
+    <script src="js/village.js"></script>
+</body>
+</html>

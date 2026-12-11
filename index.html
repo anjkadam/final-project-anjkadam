@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessQuest, The Explorer's Journal</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main" class="skip">Skip to Main Content</a>
+    <header>
+        <div class="header">
+            <a href="index.html" class="logo">
+                AccessQuest
+                <span>The Explorer's Journal</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#adventures">Expedition</a></li>
+                    <li><a href="journal.html">My Journal</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- tabindex= -1 used to allow the main element to recieve focus-->
+
+        <section class="welcome">
+            <div class="welcome-content">
+                <div class="welcome-text">
+                    <p class="subtitle">
+                        An Interactive Accessibility Adventure
+                    </p>
+
+                    <h1>The Explorer's Journal</h1>
+                    <p class="welcome-line">
+                        Every adventure begins with curiosity.
+                    </p>
+
+                    <p>
+                        Journey through three enchanted worlds,discover the principles of web accessibility, and create a journal filled with your own little discoveries.
+                    </p>
+
+                    <a href="forest.html" class="button" id="start-button">
+                        Begin Your Expedition
+                    </a>
+
+                    <p class="handwriting">
+                        A little discovery awaits...
+                    </p>
+                </div>
+
+                <img
+                    src="images/Vintage_Explorer’s_Journal_with_Greenery.png"
+                    alt="An explorer's journal surrounded by woodland decorations">
+            </div>
+        </section>
+
+
+        <section id="expedition" class="expedition">
+            <div class="container">
+                <div class="heading">
+                    <p class="subtitle">Your Adventure</p>
+                    <h2>Every discovery counts.</h2>
+                    <p>
+                        Complete three chapters and collect treasures along the way.
+                    </p>
+                </div>
+
+
+                <section class="progress-box">
+                    <div class="progress-title">
+                        <h3>Expedition Progress</h3>
+                        <p id="progress-percentage">0%</p>
+                    </div>
+
+                    <label for="expedition-progress" id="progress-text">
+                        0 of 3 chapters completed
+                    </label>
+
+                    <progress id="expedition-progress" value="0" max="3">
+                        0 of 3 chapters completed
+                    </progress>
+
+                    <ol class="steps">
+                        <li>
+                            <span class="circle" id="forest-milestone">
+                                01
+                            </span>
+                            Forest
+                        </li>
+
+                        <li>
+                            <span class="circle" id="bee-milestone">
+                                02
+                            </span>
+                            Meadow
+                        </li>
+
+                        <li>
+                            <span class="circle" id="village-milestone">
+                                03
+                            </span>
+                            Village
+                        </li>
+                    </ol>
+                </section>
+
+                <div class="heading" id="adventures">
+                    <p class="subtitle">The Trail Ahead</p>
+                    <h2>Choose your adventure.</h2>
+                </div>
+
+                <div class="adventure-cards">
+                    <article class="adventure-card">
+
+                        <img
+                            src="images/Enchanted_Forest_Archway_and_Fireflies.png"
+                            alt="An enchanted forest with a woodland path and a flowing river">
+
+                        <div class="adventure-text">
+                            <div class="chapter-info">
+                                <p class="chapter">Chapter 01</p>
+                                <p class="status" id="forest-status">
+                                    Up next
+                                </p>
+                            </div>
+                            <h3>The Forgotten Forest</h3>
+                            <p class="topic forest">
+                                Color Contrast
+                            </p>
+
+                            <p>
+                                Explore the enchanted forest, restore faded signs, reveal hidden messages and discover the importance of color contrast.
+                            </p>
+
+                            <a href="forest.html" class="card-button">
+                                Explore the Forest
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="adventure-card">
+                        <img
+                            src="images/The_Buzzing_Meadow_Adventure.png"
+                            alt="A magical world of bees, flowers and wooden bridges">
+
+                        <div class="adventure-text">
+                            <div class="chapter-info">
+
+                                <p class="chapter">Chapter 02</p>
+                                <p class="status" id="bee-status">
+                                    Not started
+                                </p>
+                            </div>
+                            <h3>The Buzzing Meadow</h3>
+                            <p class="topic bee">
+                                Keyboard Navigation
+                            </p>
+
+                            <p>
+                                Guide a little bee through the meadow, collect nectar from flowers and discover the importance of keyboard accessibility.
+                            </p>
+                            <a href="bee.html" class="card-button">
+                                Explore the Meadow
+                            </a>
+                        </div>
+                    </article>
+
+                  
+
+                    <article class="adventure-card">
+                        <img
+                            src="images/Enchanted_Treehouse_Village_at_Sunset.png"
+                            alt="A woodland village with treehouses connected by wooden bridges">
+
+                        <div class="adventure-text">
+                            <div class="chapter-info">
+                                <p class="chapter">Chapter 03</p>
+                                <p class="status" id="village-status">
+                                    Not started
+                                </p>
+                            </div>
+
+                            <h3>The Hidden Village</h3>
+                            <p class="topic village">
+                                Accessible Forms
+                            </p>
+                            <p>
+                                Repair the village entry permit, remove accessibility barriers and unlock the gates to create a welcoming experience for everyone.
+                            </p>
+
+                            <a href="village.html" class="card-button">
+                                Explore the Village
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="journal">
+            <div class="container">
+                <div class="journal-card">
+                    <div>
+                        <p class="subtitle">
+                            Your Personal Scrapbook
+                        </p>
+
+                        <h2>A little journal of your own.</h2>
+
+                        <p>
+                            Collect treasures, record your thoughts, write about your discoveries and decorate your personal journal with little reminders of your adventure.
+                        </p>
+                        <a href="journal.html" class="journal-button">
+                            Open My Journal
+                        </a>
+                    </div>
+
+                    <p class="handwriting">
+                        Make it uniquely yours.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div>
+                <p class="footer-logo">AccessQuest</p>
+                <p>Explore. Discover. Create.</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#adventures">Expedition</a></li>
+                <li><a href="journal.html">My Journal</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 AccessQuest
+            </p>
+        </div>
+
+    </footer>
+    <script src="js/index.js"></script>
+
+</body>
+</html>

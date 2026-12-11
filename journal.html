@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Explorer's Journal, AccessQuest</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip">Skip to Main Content</a>
+
+    <header>
+        <div class="header">
+            <a href="index.html" class="logo">
+                AccessQuest
+                <span>The Explorer's Journal</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#adventures">Adventures</a></li>
+                    <li><a href="journal.html" class="active">Journal</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="container forest-intro">
+            <a href="index.html#adventures">
+                Back to Adventures
+            </a>
+
+            <p class="subtitle">
+                Your Personal Adventure Book
+            </p>
+
+            <h1>The Explorer's Journal</h1>
+
+            <p>
+                Keep track of your adventures, collect treasured discoveries and record your own thoughts as you journey through the three worlds.
+            </p>
+
+            <p class="handwriting">
+                Every adventure has a story worth remembering.
+            </p>
+        </section>
+
+
+        <section class="container journal-progress-section">
+            <div class="progress-box">
+                <div class="progress-title">
+                    <h2>My Expedition</h2>
+                    <span id="journal-percentage">0%</span>
+                </div>
+
+            <label
+                for="journal-progress"
+                id="journal-progress-text">
+                0 of 3 collectibles discovered
+            </label>
+
+            <progress id="journal-progress" value="0" max="3">
+                0 out of 3
+            </progress>
+
+            <ul class="steps">
+                <li>
+                    <span class="circle" id="journal-step-one"> 1 </span>
+                    <span>Forest</span>
+                </li>
+
+                <li>
+                    <span class="circle" id="journal-step-two"> 2 </span>
+                    <span>Meadow</span>
+                </li>
+
+                <li>
+                    <span class="circle" id="journal-step-three"> 3 </span>
+                    <span>Village</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="container my-treasures">
+            <div class="heading">
+                <p class="subtitle">The Collection</p>
+                <h2>My Treasured Discoveries</h2>
+                <p>
+                    Three worlds. Three treasures. One meaningful journey.
+                </p>
+            </div>
+
+            <div class="treasure-list">
+                <article class="treasure-card" id="forest-treasure">
+                    <p class="subtitle">Chapter 01</p>
+                    <img
+                        src="images/Golden_Edged_Sparkling_Green_Leaf.png"
+                        alt="The Forest Leaf collectible"
+                        class="locked-treasure"
+                        id="journal-leaf">
+                    <h3>The Forest Leaf</h3>
+
+                    <p class="topic forest">
+                        Color Contrast
+                    </p>
+
+                    <p class="reward-status" id="journal-leaf-status">
+                        Not collected
+                    </p>
+
+                    <a href="forest.html" class="journal-button">
+                        Visit Forest
+                    </a>
+                </article>
+
+                <article class="treasure-card" id="meadow-treasure">
+                    <p class="subtitle">Chapter 02</p>
+                    <img
+                        src="images/Golden_Watercolor_Honeycomb_Reward.png"
+                        alt="The Golden Honeycomb collectible"
+                        class="locked-treasure"
+                        id="journal-honeycomb">
+                    <h3>The Golden Honeycomb</h3>
+
+                    <p class="topic bee">
+                        Keyboard Navigation
+                    </p>
+
+                    <p class="reward-status" id="journal-honeycomb-status">
+                        Not collected
+                    </p>
+
+                    <a href="bee.html" class="journal-button">
+                        Visit Meadow 
+                    </a>
+                </article>
+
+                <article class="treasure-card" id="village-treasure">
+                    <p class="subtitle">Chapter 03</p>
+                    <img
+                        src="images/Watercolor_Golden_Key_with_Green_Gem.png"
+                        alt="The Village Key collectible"
+                        class="locked-treasure"
+                        id="journal-key">
+                    <h3>The Village Key</h3>
+
+                    <p class="topic village">
+                        Accessible Forms
+                    </p>
+
+                    <p class="reward-status" id="journal-key-status">
+                        Not collected
+                    </p>
+
+                    <a href="village.html" class="journal-button">
+                        Visit Village
+                    </a>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="container write-notes">
+            <div class="heading">
+                <p class="subtitle">Make It Your Own</p>
+                <h2>Notes Along the Way</h2>
+                <p>
+                    Write down your discoveries, thoughts, memories or anything you would like to remember.
+                </p>
+            </div>
+
+            <div class="journal-paper">
+                <form id="journal-form">
+                    <label for="journal-chapter">
+                        Choose a chapter
+                    </label>
+
+                    <select id="journal-chapter" name="chapter">
+
+                        <option value="forest">
+                            The Forgotten Forest
+                        </option>
+
+                        <option value="meadow">
+                            The Buzzing Meadow
+                        </option>
+
+                        <option value="village">
+                            The Hidden Village
+                        </option>
+
+                        <option value="general">
+                            General Discoveries
+                        </option>
+                    </select>
+
+                    <p class="handwriting">
+                        Dear Journal,
+                    </p>
+
+                    <label for="journal-note">
+                        My thoughts and discoveries
+                    </label>
+
+                    <textarea
+                        id="journal-note"
+                        name="note"
+                        rows="8"
+                        placeholder="Today, I discovered..."
+                        required></textarea>
+
+                    <div class="journal-actions">
+                        <p id="word-count">
+                            0 words
+                        </p>
+
+                        <button
+                            type="submit"
+                            class="card-button"
+                            id="save-note">
+                            Save My Notes
+                        </button>
+                    </div>
+
+                    <p id="journal-feedback" role="status"></p>
+
+                </form>
+            </div>
+        </section>
+
+        <section class="container journal-entries">
+            <div class="heading">
+                <p class="subtitle">Your Memories</p>
+                <h2>My Journal Entries</h2>
+                <p>
+                    Revisit your thoughts and discoveries from each chapter.
+                </p>
+            </div>
+
+            <div class="saved-notes" id="saved-notes">
+                <p id="empty-journal">
+                    Your journal is waiting for its first story. Write something above to get started!
+                </p>
+            </div>
+        </section>
+
+        <section class="container journey-ending">
+            <div class="ending-box" id="expedition-ending">
+                <p class="subtitle" id="ending-subtitle">
+                    The Journey Continues
+                </p>
+
+                <h2 id="ending-title">
+                    Your Story Is Still Unfolding
+                </h2>
+
+                <p id="ending-message">
+                    Collect all three treasures to complete your accessibility expedition.
+                </p>
+
+                <p class="handwriting" id="ending-quote">
+                    Every small discovery makes a difference.
+                </p>
+
+                <a
+                    href="index.html#adventures"
+                    class="card-button"
+                    id="continue-expedition">
+                    Continue My Expedition
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div>
+                <p class="footer-logo">AccessQuest</p>
+                <p>Explore. Discover. Create.</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#adventures">Expedition</a></li>
+                <li><a href="journal.html">My Journal</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 AccessQuest
+            </p>
+        </div>
+    </footer>
+    <script src="js/journal.js"></script>
+
+</body>
+</html>

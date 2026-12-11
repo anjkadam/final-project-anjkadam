@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessQuest, The Explorer's Journal</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip">Skip to Main Content</a>
+    <header>
+        <div class="header">
+            <a href="index.html" class="logo">
+                AccessQuest
+                <span>The Explorer's Journal</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#adventures">Adventures</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+    <section class="container forest-intro">
+        <a href="index.html#adventures">
+            Back to Adventures</a>
+
+        <p class="subtitle">Chapter 02 · Keyboard Navigation</p>
+        <h1>The Buzzing Meadow</h1>
+        <p>
+            The bees of the Buzzing Meadow have lost their way home. Help the little bee navigate through the flowers, collect nectar and return safely to its hive.
+        </p>
+
+        <p class="handwriting">
+            Every explorer deserves a way forward.
+        </p>
+        </section>
+
+    <section class="container forest-challenge" id="bee-challenge">
+        <div class="progress-title">
+            <h2>Restore the Meadow</h2>
+                <span id="bee-progress-text">0 / 4</span>
+            </div>
+
+        <label for="bee-progress">
+        Flowers collected</label>
+        
+        <progress id="bee-progress" value="0" max="4">
+            0 out of 4</progress>
+
+        <div class="forest-instructions">
+            <p class="subtitle">Your Mission</p>
+                <h2>Follow the Flower Trail</h2>
+            <p>
+                Guide the little bee through the meadow and collect nectar from all four flowers to help it return home. Try using your keyboard to complete the challenge.
+            </p>
+        </div>
+
+        <div class="flower-field">
+            <img
+                class="field-image"
+                src="images/Watercolor_Sunset_Meadow_Path.png"
+                alt="A sunny meadow with a winding path">
+
+            <img
+                class="little-bee"
+                id="little-bee"
+                src="images/Cheerful_Watercolor_Storybook_Bee.png"
+                alt="A little bee exploring the meadow">
+                
+        <button
+            type="button"
+            class="flower-button flower-one"
+            id="flower-one">
+
+            <img
+            src="images/Golden_Yellow_Watercolor_Flower.png"
+            alt="Collect nectar from the yellow flower">
+        </button>
+        
+        <button
+            type="button"
+            class="flower-button flower-two"
+            id="flower-two">
+
+            <img
+            src="images/Glowing_Pink_Blossom_with_Leaves.png"
+            alt="Collect nectar from the pink flower">
+        </button>
+
+        <button
+            type="button"
+            class="flower-button flower-three"
+            id="flower-three">
+            
+            <img
+            src="images/Glowing_Cream_Flower_on_Dark_Background.png"
+            alt="Collect nectar from the white flower">
+        </button>
+        
+        <button
+            type="button"
+            class="flower-button flower-four"
+            id="flower-four">
+
+            <img
+            src="images/Watercolor_Purple_Flower_Glow.png"
+            alt="Collect nectar from the purple flower">
+        </button>
+    </div>
+
+    <div class="symbol-progress">
+        <p>Nectar collected</p>
+        <p id="nectar-count">0 / 4</p>
+    </div>
+
+    <div class="keyboard-guide">
+            <div class="key-instruction">
+                <kbd>Tab</kbd>
+                <p>Move forward</p>
+            </div>
+            
+            <div class="key-instruction">
+                <kbd>Shift + Tab</kbd>
+                <p>Move backward</p>
+            </div>
+            
+            <div class="key-instruction">
+                <kbd>Enter / Space</kbd>
+                <p>Collect nectar</p>
+            </div>
+        </div>
+        
+        <p class="keyboard-hint">
+            You can also select the flowers using your mouse or touchscreen.
+        </p>
+
+        <p class="challenge-feedback"
+        id="bee-feedback"
+        role="status">
+        Navigate between the flowers to collect nectar.
+        </p>
+        
+    <div class="forest-note">
+        <p class="subtitle">Explorer's Note</p>
+        <p>
+            Not everyone uses a mouse to navigate websites. Interactive elements should be accessible using a keyboard and follow a logical navigation order.
+        </p>
+
+        <p>
+            Visible focus indicators help users understand which element they are currently interacting with. Native buttons also allow users to activate them using Enter or Space.
+        </p>
+    </div>
+</section>
+
+<section class="container forest-reward meadow-reward">
+    <p class="subtitle">Your Reward</p>
+    
+    <img
+    src="images/Golden_Watercolor_Honeycomb_Reward.png"
+    alt="Golden Honeycomb collectible">
+    
+    <h2>The Golden Honeycomb</h2>
+    <p class="handwriting">
+        A little courage goes a long way.
+    </p>
+
+    <p>
+        Collect nectar from all four flowers and guide the little bee home to earn your second collectible.
+    </p>
+    
+    <p class="reward-status"
+       id="honeycomb-status"
+       role="status">
+       
+       Reward locked
+    </p>
+
+        <button
+            type="button"
+            class="card-button"
+            id="collect-honeycomb"
+            disabled>
+        Collect Golden Honeycomb
+         </button>
+
+            <div class="meadow-links">
+                <a href="journal.html" class="journal-button">
+                    View My Journal</a>
+
+                <button
+                    type="button"
+                    class="card-button"
+                    id="next-chapter"
+                    disabled>
+                    Next Chapter
+                </button>
+            </div>
+        </section>
+    </main>
+    
+    
+    <footer>
+        <div class="footer">
+            <div>
+                <p class="footer-logo">AccessQuest</p>
+                <p>Explore. Discover. Create.</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#adventures">Expedition</a></li>
+                <li><a href="journal.html">My Journal</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 AccessQuest
+            </p>
+
+        </div>
+    </footer>
+    <script src="js/bee.js"></script>
+
+</body>
+</html>
